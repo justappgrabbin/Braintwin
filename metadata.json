@@ -1,0 +1,6 @@
+{
+  "name": "Epileptor Twin",
+  "description": "Virtual Epileptic Patient digital twin workbench combining The Virtual Brain Epileptor neural mass dynamics with Bayesian parameter inference and electrode validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
